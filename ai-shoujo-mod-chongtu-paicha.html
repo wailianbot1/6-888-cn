@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI少女 加了扩展模组后报错闪退怎么办：二分法定位冲突文件与回退步骤</title>
+<meta name="description" content="AI少女 加了扩展模组后报错闪退怎么办：二分法定位冲突文件与回退步骤">
+<link rel="canonical" href="https://wailianbot1.github.io/6-888-cn/ai-shoujo-mod-chongtu-paicha.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/6-888-cn/">资料笔记</a></p>
+<h1>AI少女 加了扩展模组后报错闪退怎么办：二分法定位冲突文件与回退步骤</h1>
+<p>不少玩家在玩 AI少女 时都有过类似经历：原本纯净本体运行非常稳定，结果一次性往 mods 目录里拖进几十个新的服装、发型或场景 zipmod 压缩包后，再打开游戏要么在加载条卡死，要么一进捏人界面就直接报错闪退。面对动辄上百个扩展文件，盲目一个个删效率太低，用「二分法」配合日志排查，通常五六轮就能精准揪出问题文件。说明：本文与 ILLUSION、ILLGAMES 无隶属关系，仅做 PC 端模组排错经验记录；本系列作品仅支持 PC（Windows 电脑），没有手机版。</p>
+<h2>一、先别急着重装，先看 LogOutput.log 里的最后报错</h2>
+<p>在动手移动文件之前，先打开游戏根目录下的 BepInEx\LogOutput.log，直接拉到文档最底部。重点搜索 Error、Exception、Failed to load 这几个关键词。很多时候日志里会直接写出出错的 zipmod 文件名或插件 dll 名称，例如某个扩展包压缩损坏、缺少前置骨骼插件，或者两个不同版本的材质插件同时注册了相同编号。如果日志已经明确点名，直接移走对应文件再重启就能立竿见影。</p>
+<h2>二、日志没点名时，用二分法快速缩小范围</h2>
+<p>当日志只提示内存溢出或通用异常、看不出具体元凶时，最稳妥的方法是二分法排查。先在游戏目录外面新建一个临时文件夹（例如 D:\TempMods），把最近新增的那批模组剪出一半放进临时文件夹，留下一半在原 mods 目录中，然后启动游戏测试。如果这次正常进入且不闪退，说明问题文件就在被移走的那一半里；如果依旧闪退，说明问题在留下的这一半里。按同样思路把可疑区间再对半分，哪怕新增了 128 个文件，最多测 7 次就能锁定到单个冲突包。</p>
+<h2>三、重点盯防三类高发冲突模组</h2>
+<p>根据常见排错经验，有三类扩展包最容易引发闪退：第一类是同名但不同版本号的重复包，比如旧版和新版服装包同时留在目录里，容易导致资源 GUID 冲突；第二类是未完全下载或解压中断的残缺压缩包，体积异常偏小，引擎读取文件头时会直接崩溃；第三类是超大规模的高清贴图包，单独装没问题，但和大量自定义建筑同时加载时会把显存与虚拟内存一起撑爆。</p>
+<h2>四、排查前置插件与核心框架版本</h2>
+<p>有些服装或滑块扩展本身没坏，但它们依赖特定版本的前置插件（如材质编辑工具、骨骼扩展或列表加速组件）。如果你的核心框架停留在老版本，新模组调用不到对应接口，就会在加载角色卡时抛出异常。每次大批量更新扩展包之前，先核对一次核心插件目录，确保依赖组件版本齐平，不要把不同时期的整合包插件混拼在一起。</p>
+<h2>五、养成「分批试跑 + 变更记录」的回退习惯</h2>
+<p>为了以后不再陷入大排查，建议每次只新增 5 到 10 个扩展包，新建一个带日期的子文件夹放进去，跑通主界面和捏人列表确认无报错后，再归并到常规目录；同时把旧的可用配置留一份压缩备份。若需要对照具体的错误代码与模组修复思路，可以查看 <a href="https://6-888.cn/topics/ai-shoujo-mod-baocuo/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">AI少女 模组报错与冲突排查专题</a>，常规闪退与系统环境检查可参考 <a href="https://6-888.cn/guides/troubleshooting.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">PC 3D 游戏常见故障排错总览</a>。更多同类型 PC 端 3D 作品的图文攻略与资料整理，可访问 <a href="https://illusiong.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=6-888-20261219">Illusion 中文资料汇总站</a>。</p>
+</body>
+</html>
