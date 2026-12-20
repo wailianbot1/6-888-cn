@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayHome 与同类 PC 3D 捏人游戏存档备份与换机迁移指南：避免重装丢失进度与角色卡</title>
+<meta name="description" content="PlayHome 与同类 PC 3D 捏人游戏存档备份与换机迁移指南：避免重装丢失进度与角色卡">
+<link rel="canonical" href="https://wailianbot1.github.io/6-888-cn/playhome-cundang-beifen-qianyi.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/6-888-cn/">资料笔记</a></p>
+<h1>PlayHome 与同类 PC 3D 捏人游戏存档备份与换机迁移指南：避免重装丢失进度与角色卡</h1>
+<p>玩 PlayHome 以及同类型 PC 端 3D 捏人作品时，最让人头疼的往往不是安装本身，而是换新电脑、重装 Windows 系统或者清理硬盘后，才发现辛辛苦苦捏了几十个小时的角色卡、自定义服装预设、搭建好的场景布局和推进了很久的存档进度全都随着旧目录一起清空了。提前摸清核心数据存放位置，建立一套轻量、可复用的备份与迁移流程，能让你在换机或升级硬盘时无缝衔接。说明：本文与 ILLUSION、ILLGAMES 无隶属关系，仅做 PC 端存档备份与迁移经验记录；本系列作品仅支持 PC（Windows 电脑），没有手机版。</p>
+<h2>一、先找齐三类必须备份的核心目录</h2>
+<p>这类 PC 3D 作品的数据通常不会全部塞进单一存档文件里，而是分散在游戏根目录与系统文档目录中。以 PlayHome 及常见同系列作品为例，迁移前务必重点核对以下三处：第一是游戏根目录下的 UserData 文件夹，里面集中存放着角色卡（chara）、服装搭配预设（coordinate）、自定义场景（studio\scene）以及剧情进度存档（save）；第二是 BepInEx\config 目录，这里记录了你长期微调过的画质、镜头、快捷键与各类插件开关参数；第三是部分作品写入 Windows 用户文档或 AppData 目录下的独立配置文件，搬家前顺手搜一下作品名确认有无遗漏。</p>
+<h2>二、大体积 mods 目录与核心数据的分层迁移策略</h2>
+<p>很多玩家的完整游戏目录动辄一两百 GB，其中超过八成体积来自 mods 里的扩展包与高清材质，真正不可替代的个人成果（UserData 与 config）往往只有几十 MB 到几百 MB。因此最稳妥的做法是分层备份：把 UserData 和 BepInEx\config 按日期打包压缩，存一份到移动硬盘或个人私密存储空间里，哪怕以后换了全新整合包，只要把这两份压缩包解压覆盖回去，个人角色、场景和习惯配置就能瞬间还原；而大体积的 mods 目录则建议在换盘时用带校验功能的复制工具整目录拷贝，避免中途断电或传输报错导致个别压缩包损坏。</p>
+<h2>三、换机后常见「读档失败」与「角色加载异常」怎么处理</h2>
+<p>如果在新电脑上拷贝完旧存档后发现进不去游戏或读档报错，通常有三个原因：其一是新电脑存放路径带了中文字符或文件夹层级过深，先移到纯英文短路径再启动；其二是新系统的 Windows 运行库与 DirectX 组件未补全，导致程序读取旧配置时直接崩溃；其三是新旧环境的插件版本不一致，旧存档或角色卡依赖的扩展模组没有同步拷过来。遇到最后一种情况，对照旧目录的插件列表补齐缺失依赖，或者在迁移前记录一份已装插件清单，就能迅速恢复一致。</p>
+<h2>四、给日常游玩加上低成本的「变更前快照」习惯</h2>
+<p>除了换机大迁移，平时每次准备大批量新增扩展模组、升级核心插件或者测试新画质补丁之前，都建议花十秒钟把 UserData\save 和 BepInEx\config 复制一份到带日期的备份文件夹里。这样即便新插件引发闪退、白屏或参数错乱，也能随时退回上一个稳定状态，不用反复重头配置。更多细致的目录对照与迁移步骤，可以查看 <a href="https://6-888.cn/guides/save-backup.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">PC 3D 捏人游戏存档备份与迁移教程</a>，PlayHome 基础运行环境与入门说明可参考 <a href="https://6-888.cn/guides/playhome.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">PlayHome 新手入门与配置指南</a>。更多同类型 PC 端 3D 作品的图文攻略与资料汇总，可访问 <a href="https://illusiong.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=6-888-20261220">Illusion 中文资料汇总站</a>。</p>
+</body>
+</html>
