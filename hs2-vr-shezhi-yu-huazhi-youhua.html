@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honey Select 2与AI少女VR模式配置指南：串流延迟、分辨率缩放与帧率稳定设置</title>
+<meta name="description" content="Honey Select 2与AI少女VR模式配置指南：串流延迟、分辨率缩放与帧率稳定设置">
+<link rel="canonical" href="https://wailianbot1.github.io/6-888-cn/hs2-vr-shezhi-yu-huazhi-youhua.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/6-888-cn/">资料笔记</a></p>
+<h1>Honey Select 2与AI少女VR模式配置指南：串流延迟、分辨率缩放与帧率稳定设置</h1>
+<p>在 PC 端体验 Honey Select 2 与 AI少女的 VR 模式时，玩家最常遇到的痛点不是头显连不上，而是进画面后掉帧严重、视角晃动发晕，或者控制器按键映射不顺手。由于 VR 模式需要同时渲染左右眼双视角画面，对显卡算力和显存带宽的要求明显高于普通平面显示。先作两点说明：本文为个人整理的调试指南，与 ILLUSION、ILLGAMES 无隶属关系；相关作品仅支持 PC（Windows 电脑），没有手机版。</p>
+<h2>一、启动 VR 前的硬件与环境检查</h2>
+<p>开始调试前，建议先确认三项基础条件：第一，显卡驱动保持在近期稳定版本，避免老旧驱动引发 SteamVR 合成器报错；第二，若采用无线串流方案，电脑尽量通过千兆网线直连路由器，头显连接独立的 5GHz 或 6GHz 频段，减少局域网波动带来的画面撕裂与操作延迟；第三，先在普通桌面模式下进入一次游戏并确认无任何插件弹窗报错，再去开启 VR 启动项。</p>
+<p>完整的头显连接步骤与基础运行环境核对，可以参考 <a href="https://6-888.cn/guides/vr-setup.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">PC 端 VR 模式连接与启动配置说明</a>，先把底座环境调通再做精细画质优化。</p>
+<h2>二、分辨率缩放与抗锯齿的取舍原则</h2>
+<p>很多玩家习惯把渲染分辨率直接拉到 150% 以上，同时开启最高档阴影与景深，结果显存瞬间打满，帧率跌到四十帧以下，佩戴几分钟就会感到明显眩晕。VR 模式下最优先保证的指标永远是「稳帧」，其次才是单帧锐度。</p>
+<p>具体调优思路如下：</p>
+<ol><li><strong>关闭不必要的后期滤镜</strong>：动态模糊、过重景深与泛光特效在普通显示器上观感尚可，但在头显里反而会让边缘发糊且白白消耗显卡性能，建议优先关闭。</li><li><strong>分段测试渲染倍率</strong>：先把 SteamVR 或串流软件的渲染分辨率回调至 100%，观察帧时间曲线是否稳定在刷新率阈值以内；若显卡余量充足，再以 10% 为步长缓慢上调。</li><li><strong>适当下调实时阴影与反射精度</strong>：室内多光源场景下，实时阴影分辨率是最大的性能杀手，将其从超高降到中等通常能换来二十帧以上的提升，而观感差异并不刺眼。</li></ol>
+<p>关于各项画质开关对显卡占用的具体影响，可以结合 <a href="https://6-888.cn/guides/graphics-settings.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">PC 端画质选项与性能平衡参考</a> 逐项对照微调。</p>
+<h2>三、视角定位与手柄按键习惯适配</h2>
+<p>初次进入 VR 场景时，如果发现身高比例偏高或偏低、视角偏离中心，可以通过重新校准游玩空间地面高度，或在插件配置里微调默认摄像机偏移量来修正。对于无线串流用户，若习惯坐姿体验，建议在串流端开启定心快捷键，随时一键回正视角，同时把常用菜单呼出绑定到顺手的侧键，减少频繁摘下头显切回桌面操作鼠标的麻烦。</p>
+<h2>四、排查 VR 闪退的快捷顺序</h2>
+<p>如果桌面模式正常、一开 VR 就闪退，建议按「排查 VR 专用插件版本 → 暂时关闭第三方录屏与帧率叠加层 → 降低单场景角色与高精度模组数量」的顺序逐一验证。很多时候冲突来自显卡驱动自带的画面叠加层与头显渲染通道抢占资源。更多 PC 端作品配置资料与工具入口可查阅 <a href="https://illusiong.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=6-888-20261221">PC 端作品整理与排错目录</a>。</p>
+</body>
+</html>
