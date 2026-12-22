@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI少女存档位置与换机迁移注意事项：角色数据、房屋蓝图与插件配置同步方法</title>
+<meta name="description" content="AI少女存档位置与换机迁移注意事项：角色数据、房屋蓝图与插件配置同步方法">
+<link rel="canonical" href="https://wailianbot1.github.io/6-888-cn/ai-shoujo-cundang-beifen-yu-qianyi.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/6-888-cn/">资料笔记</a></p>
+<h1>AI少女存档位置与换机迁移注意事项：角色数据、房屋蓝图与插件配置同步方法</h1>
+<p>在 Windows 电脑上长期游玩 AI少女 后，玩家往往会积累大量自己捏制的角色卡、精心搭建的岛屿房屋蓝图以及调试好的插件参数。一旦遇到更换新电脑、重装系统或迁移到更大容量固态硬盘的情况，如果只复制了游戏主程序而漏掉数据目录，进游戏后就会发现存档归零或建筑贴图错乱。本文整理完整的目录清单与迁移步骤，帮助你安全无损地完成换机同步。声明：本文为玩家独立整理的技术文档，与 ILLUSION、ILLGAMES 无隶属关系；该作仅支持 PC（Windows 电脑），没有手机版。</p>
+<h2>一、明确必须备份的四大核心目录</h2>
+<p>AI少女 的个人数据主要集中在游戏根目录下的几个固定位置，迁移前请逐一核对，不要遗漏：</p>
+<ol><li><strong>UserData 目录</strong>：这是最关键的数据区，内部包含游戏进度存档（save）、自定义角色卡（chara）、服装搭配预设（coordinate）以及房屋建筑蓝图（housing）。只要完整保留这个文件夹，核心游玩进度与创作成果就都在。</li><li><strong>mods 目录</strong>：存放所有额外安装的 zipmod 服装、发型、家具与材质素材包。如果只拷贝了角色卡却没有同步 mods，换机后读取角色时就会大面积缺材质或恢复默认造型。</li><li><strong>BepInEx/config 目录</strong>：保存了你在游戏内按快捷键调整好的画质参数、翻译设置、镜头速度与各类插件开关。同步这一目录可以免去换机后重新逐项配置的麻烦。</li><li><strong>注册表路径记录</strong>：部分老版本启动器会读取系统注册表中的安装目录项，如果新电脑盘符不同，换机后先运行一次配置启动器即可自动刷新路径记录。</li></ol>
+<h2>二、大体积目录的稳妥打包与校验方式</h2>
+<p>由于 mods 目录与高精细度素材包往往包含数万个零散文件，直接通过 U 盘逐个复制不仅速度极慢，还容易在中断时漏掉单个文件。建议在旧电脑上先使用压缩工具将 UserData 与 mods 分别打包为无压缩存储模式（仅打包不压缩，速度最快且不损文件），计算一次压缩包校验值后再拷贝到新盘。解压到新电脑时，务必选择纯英文路径，避免目录名带中文或空格引发加载异常。</p>
+<h2>三、换机后首次启动的核对顺序</h2>
+<p>文件全部就位后，不要急着立刻读入复杂的多层房屋存档。先确认新电脑已安装完整的基础运行库与最新稳定版显卡驱动，再以默认中等画质启动游戏进入主菜单。进入角色列表检查自定义卡片缩略图是否正常显示，随后载入一份主线进度，观察人物服装、发型与岛屿建筑是否全部完整渲染。如果发现某个旧蓝图提示缺少家具部件，说明对应素材包漏拷或版本不一致，对照旧盘 mods 目录补齐即可。关于 PC 端下载与整理说明，可参考 6-888.cn 下载指引页（<a href="https://6-888.cn/download.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">https://6-888.cn/download.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219</a>）与首页资料导航（<a href="https://6-888.cn/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219">https://6-888.cn/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1219</a>）。</p>
+<h2>四、定期增量备份降低意外损失</h2>
+<p>除了换机时做全量迁移，日常游玩中也建议每周将 UserData 目录单独备份到另一块硬盘。该目录体积相对较小、复制只需几秒钟，却能在误删存档、插件升级冲突或硬盘突发故障时保住全部角色与房屋心血。更多 PC 端作品资料与实用索引，欢迎前往主站查阅（<a href="https://illusiong.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=6888-20261222">https://illusiong.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=6888-20261222</a>）。</p>
+</body>
+</html>
