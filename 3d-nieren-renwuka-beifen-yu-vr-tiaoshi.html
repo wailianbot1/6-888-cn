@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D 捏人人物卡分类备份迁移与 PC VR 头显画面调试实用手册</title>
+<meta name="description" content="3D 捏人人物卡分类备份迁移与 PC VR 头显画面调试实用手册">
+<link rel="canonical" href="https://wailianbot1.github.io/6-888-cn/3d-nieren-renwuka-beifen-yu-vr-tiaoshi.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/6-888-cn/">资料笔记</a></p>
+<h1>3D 捏人人物卡分类备份迁移与 PC VR 头显画面调试实用手册</h1>
+<p>随着游玩时间增长，很多 PC 3D 捏人游戏玩家手里都会积累上百张人物卡、服装搭配预设与工作室场景存档；与此同时，也有不少玩家准备尝试连接 VR 头显，以沉浸视角近距离欣赏自己制作的角色与布景。但在换电脑迁移数据或初次配置 VR 环境时，常常会遇到人物卡缺失配件、头显画面模糊、视角高度异常或帧率不稳等状况。本文结合实际整理经验，把人物卡分类管理、跨机迁移以及 VR 基础调试串成一套清晰流程。本文为玩家整理的独立资料笔记，与 ILLUSION、ILLGAMES 无隶属关系；该作仅支持 PC（Windows 电脑），没有手机版。</p>
+<h2>一、建立清晰的人物卡与模组依赖对应表</h2>
+<p>人物卡文件本身通常只记录骨骼比例、五官数值、妆容参数与服饰编号，真正让角色呈现完整外观的，是本地模组目录中对应的发型、皮肤贴图与饰品资源包。如果只复制了人物卡图片而忘了同步配套模组，迁移到新电脑后就会出现光头、默认素体、贴图发白或服装透明等现象。建议按风格与作品名称建立分类子文件夹，并在导入新卡时顺手记录所需扩展包清单，定期把人物卡目录、服装预设目录与模组目录成对备份到移动固态硬盘或独立数据盘。关于人物卡目录结构、导入核对与常见缺件处理，可参考<a href="https://6-888.cn/guides/character-card.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=6888_20261226">人物卡使用指南</a>。</p>
+<h2>二、跨电脑迁移时的版本一致与路径检查</h2>
+<p>更换新主机或重装 Windows 系统后，迁移数据的正确步骤是：先在目标机器上补齐基础运行库并确保游戏主程序版本与旧机一致，再将备份好的用户数据文件夹与常用插件配置完整还原。还原后不要急着一次性塞入全部新模组，先加载几张常用人物卡验证面部细节、发丝光影与服装材质是否显示正常。同时务必确保新路径为纯英文短目录，避免中文字符引发插件读取失败；如果使用多块硬盘，尽量将主程序与高频模组留在固态硬盘内以缩短读取时间。</p>
+<h2>三、PC VR 头显连接与分辨率帧率平衡技巧</h2>
+<p>准备开启 VR 模式时，优先确认显卡接口连接稳固、串流网络或数据线带宽充足，并提前启动对应的 VR 运行平台。由于双眼同步渲染对显卡算力和显存的消耗明显高于普通平面显示器，初次进入时不要直接拉满超采样倍率，建议先在百分之百基准渲染比例下测试帧率稳定性，适当降低实时阴影、景深虚化与背景环境反射档位，确保转头时画面跟手不眩晕，随后再根据显存余量逐步微调清晰度。详细的头显适配步骤与常见黑屏排查，可查看<a href="https://6-888.cn/guides/vr-setup.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=6888_20261226">VR 环境配置指南</a>。</p>
+<h2>四、手柄按键映射与舒适度微调</h2>
+<p>进入 VR 场景后，建议先熟悉视角重置、身高高度微调与菜单呼出三个高频操作按键，避免因默认坐姿或站姿高度偏差影响观看比例。长时间体验时注意分段休息，并保持机箱散热风道畅通，防止显卡过热降频导致帧率波动。更多 PC 3D 捏人游戏资料整理与索引，可访问<a href="https://illusiong.com/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=6888_20261226">illusiong.com</a> 查阅。</p>
+</body>
+</html>
